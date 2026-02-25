@@ -1,0 +1,28 @@
+- System Security - The measures and practices to put in place to protect computer systems, networks, and data from unauthorized access, damage, or theft
+- Vulnerability - Weaknesses in a system that can be exploited
+- Common Threats:
+     - Insider threats
+     - Social Engineering
+     - Malware
+     - Man-in-the-Middle
+     - Denial of Service
+- Access Control - Controls who can get in and what they can do.
+     - Discretionary Access Control - Owner decides who can access resources. (ex: Google Drive)
+     - Mandatory Access Control - Based on security labels/classifications
+     - Role-Bases Access Control - Bassed on job role
+     - Attribute-Based Access Control - Based on attributes (location, role, time)
+- Ways to control Access:
+- Least Privilege - Users should only have access to what they need, nothing more.
+- Time-Based Access - Only certain hours of the day
+- Geofencing - Only when a user is in a specific location
+- Where is access controlled?
+     - Physical perimeter (ex: fences, locked doors, security guards)
+     - System Boundary (ex: firewalls)
+- System surveillance:
+     - Security Information and Event Management (SIEM)
+     - Security Orchestration, Automation, and Response (SOAR)
+     - Extended Detection and Response (XDR)
+- Integrity Monitoring - Monitors system files and configs, logs, installed software, and user permissions
+- IoT and Physical Security:
+     - Devices
+     - Cameras and sensors
