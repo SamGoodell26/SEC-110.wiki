@@ -1,0 +1,29 @@
+### Network
+- Group of interconnected devices that communicate and exchange data
+- Topologies - Describes how devices in a network are arranged
+     - Bus - Devices are connected via single cable. Simple and cost effective, but insecure and may have performance issues
+     - Ring - Devices are connected on a lopp where data travels one direction. Simple, but not scalable. Still prone to perfomance issues
+     - Star - Devices all connect to a central hub. Scalable, simple troubleshooting. One point of failure
+     - Mesh - Devices each connect to multiple other devices, creating a web or "mesh". Expensive + complex, not scalable. Very reliable, fault tolerant.
+- Devices:
+     - Servers - Provide resources, data, programs, or services to other devices
+     - Hubs - Simple network device that sends incoming data to all attached devices
+     - Switches - Connects multiple devices and direct packets to their destination devices
+     - Routers - Connect networks to each other and direct packets to their destination network
+     - Bridges - Connect network segments to make then act as a single network
+     - Access Point - Allow wireless devices to connect to a wired network
+- Types of Networks
+     - LAN - Small area
+     - WLAN - Small area WiFi
+     - WAN - Covers large geographical area
+     - MAN - Covers a city or campus
+     - PAN - Very small network (bluetooth) 
+- OSI Model
+     - Physical Layer (1) - Wires and signals. Carries data
+     - Data Link Layer (2) - Getting data across the wires. Uses MAC addresses
+     - Network Layer (3) - Finding the best route. IP addresses and routers
+     - Transport Layer (4) - Keeping data in order. TCP and UDP
+     - Session Layer (5) - Managing connections. Keeping you connected
+     - Presentation Layer (6) - Translation Data. Converts data into a format your device understands
+     - Application Layer (7) - What you see and use
+
