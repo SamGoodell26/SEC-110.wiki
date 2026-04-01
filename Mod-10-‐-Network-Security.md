@@ -1,0 +1,72 @@
+### Why Network Security Matters
+- More devices = more vulnerabilities
+- Easier access often means weaker protection
+- Data breaches
+- Financial Losses
+- Privacy Violations
+### Common Network Threats
+- Passive Attacks - Monitoring network traffic without changing it
+     - Packet Sniffing - Capturing data send using tools like wireshark
+     - Traffic Analysis - Studying communication patterns
+     - Man-in-the-middle Attacks - Intercepting private communication
+- Active Attacks
+     - Denial of Service (DoS) - Overwhelming network resources
+     - Distributed DoS (DDoS) - Using multiple compromised systems
+     - IP Spoofing - Faking an IP address to impersonate another device
+     - Session Hijacking - Taking over someone else's active login session
+### Network Vulnerabilities
+- Unencrypted Communications
+- Weak authentication
+- Unpatched systems
+- Misconfigured devices
+### Security at each OSI Layer
+- Physical Layer (1)
+     - Physical access controls - Locked doors, etc.
+     - Wireless security concerns - Signal interception, rogue access points
+     - Cable tapping - Direct access to nerwork cables
+- Data Link Layer (2)
+     - MAC address spoofing - Changing device identifiers
+     - ARP poisoning - Corrupting address resolution tables
+     - VLAN security - Isolating network segments
+- Network Layer (3)
+     - IP address spoofing
+     - Routing attacks
+     - ICMP attacks
+- Transport Layer (4)
+     - Port scanning
+     - TCP hijacking
+     - UDP flooding
+- Upper Layers (5-7)
+     - Application vulnerabilities
+     - Exploitation
+     - Malware delivery
+### Network Defense Strategies
+- Defense in Depth
+     - Multiple security layers - no single point of failure
+     - Redundant controls - backup security measures
+     - Security onion - Peeling back layers of protection
+<img width="257" height="144" alt="image" src="https://github.com/user-attachments/assets/8f5f8f28-11d0-4769-bfd2-17951a3c618c" />
+
+- Network Segmentation
+     - DMZ - Separating public and private networks
+     - VLANs
+     - Subnetting for security - Limiting domains and access
+- Access Controls
+     - Authentication
+     - Authorization
+     - Accounting
+- Firewalls
+     - Packet filtering
+     - Stateful inspection
+     - Application layer filtering
+     - Firewall rules
+- Intrusion Detection and Prevention
+     - Network IDS - Monitoring for sus traffic patterns
+     - Host-Bases IDS - Watching individual systems
+     - Signature-based detection - Known attack patterns
+     - Anomaly-based detection - Unusual behavior identifaction
+- Wi-Fi Security
+     - WEP - Easily broken encryption
+     - WPA/WPA2 - Stronger protection
+     - WPA3 - Latest security standard
+     - Enterprise vs. Personal - Different authentication methods
